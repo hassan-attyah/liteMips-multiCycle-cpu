@@ -1,0 +1,392 @@
+$date
+	Sun Apr 19 13:29:41 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ns
+$end
+$scope module control_unit_tb $end
+$var wire 1 ! reg_write $end
+$var wire 1 " reg_dst $end
+$var wire 1 # pc_write_cond $end
+$var wire 1 $ pc_write $end
+$var wire 1 % pc_src $end
+$var wire 1 & mem_write $end
+$var wire 1 ' mem_to_reg $end
+$var wire 1 ( mem_read $end
+$var wire 1 ) ir_write $end
+$var wire 1 * i_or_d $end
+$var wire 2 + alu_src_b [1:0] $end
+$var wire 1 , alu_src_a $end
+$var wire 2 - alu_op [1:0] $end
+$var reg 1 . clk $end
+$var reg 6 / funct [5:0] $end
+$var reg 6 0 opcode [5:0] $end
+$var reg 1 1 reset $end
+$scope module uut $end
+$var wire 1 . clk $end
+$var wire 6 2 funct [5:0] $end
+$var wire 6 3 opcode [5:0] $end
+$var wire 1 1 reset $end
+$var parameter 2 4 ALU_ADD $end
+$var parameter 2 5 ALU_AND $end
+$var parameter 2 6 ALU_OR $end
+$var parameter 2 7 ALU_SUB $end
+$var parameter 6 8 BEQ $end
+$var parameter 3 9 DECODE $end
+$var parameter 3 : EX_BEQ $end
+$var parameter 3 ; EX_LWSW $end
+$var parameter 3 < EX_RTYPE $end
+$var parameter 3 = FETCH $end
+$var parameter 6 > FUNCT_ADD $end
+$var parameter 6 ? FUNCT_AND $end
+$var parameter 6 @ FUNCT_OR $end
+$var parameter 6 A FUNCT_SUB $end
+$var parameter 6 B LW $end
+$var parameter 3 C MEM_READ $end
+$var parameter 3 D MEM_WRITE $end
+$var parameter 6 E R_TYPE $end
+$var parameter 6 F SW $end
+$var parameter 3 G WB_LW $end
+$var parameter 4 H WB_RTYPE $end
+$var reg 2 I alu_op [1:0] $end
+$var reg 1 , alu_src_a $end
+$var reg 2 J alu_src_b [1:0] $end
+$var reg 1 * i_or_d $end
+$var reg 1 ) ir_write $end
+$var reg 1 ( mem_read $end
+$var reg 1 ' mem_to_reg $end
+$var reg 1 & mem_write $end
+$var reg 4 K next_state [3:0] $end
+$var reg 1 % pc_src $end
+$var reg 1 $ pc_write $end
+$var reg 1 # pc_write_cond $end
+$var reg 1 " reg_dst $end
+$var reg 1 ! reg_write $end
+$var reg 4 L state [3:0] $end
+$upscope $end
+$scope task show $end
+$var reg 128 M label [127:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+b1000 H
+b111 G
+b101011 F
+b0 E
+b110 D
+b101 C
+b100011 B
+b100010 A
+b100101 @
+b100100 ?
+b100000 >
+b0 =
+b11 <
+b10 ;
+b100 :
+b1 9
+b100 8
+b1 7
+b10 6
+b11 5
+b0 4
+$end
+#0
+$dumpvars
+bx M
+b0 L
+b1 K
+b1 J
+b0 I
+b0 3
+b0 2
+11
+b0 0
+b0 /
+0.
+b0 -
+0,
+b1 +
+0*
+1)
+1(
+0'
+0&
+0%
+1$
+0#
+0"
+0!
+$end
+#5
+1.
+#10
+b100011001000101010101000100001101001000 M
+b1 K
+1$
+b1 +
+b1 J
+1)
+1(
+0.
+b100000 /
+b100000 2
+01
+#15
+b11 K
+0$
+b11 +
+b11 J
+0)
+0(
+b1 L
+1.
+#20
+b10001000100010101000011010011110100010001000101 M
+0.
+#25
+1,
+b1000 K
+b0 +
+b0 J
+b11 L
+1.
+#30
+b100010101011000010111110101001001010100010110010101000001000101 M
+0.
+#35
+1!
+1"
+b0 K
+0,
+b1000 L
+1.
+#40
+1!
+1"
+b100101 /
+b100101 2
+b101011101000010010111110101001001010100010110010101000001000101 M
+0.
+#45
+b1 K
+1$
+b1 +
+b1 J
+1)
+1(
+0!
+0"
+b0 L
+1.
+#50
+b100011001000101010101000100001101001000 M
+0.
+#55
+b11 K
+0$
+b11 +
+b11 J
+0)
+0(
+b1 L
+1.
+#60
+b10001000100010101000011010011110100010001000101 M
+0.
+#65
+b10 -
+b10 I
+1,
+b1000 K
+b0 +
+b0 J
+b11 L
+1.
+#70
+b100010101011000010111110101001001010100010110010101000001000101 M
+0.
+#75
+1!
+1"
+b0 K
+b0 -
+b0 I
+0,
+b1000 L
+1.
+#80
+1!
+1"
+b0 /
+b0 2
+b100 0
+b100 3
+b101011101000010010111110101001001010100010110010101000001000101 M
+0.
+#85
+b1 K
+1$
+b1 +
+b1 J
+1)
+1(
+0!
+0"
+b0 L
+1.
+#90
+b100011001000101010101000100001101001000 M
+0.
+#95
+b100 K
+0$
+b11 +
+b11 J
+0)
+0(
+b1 L
+1.
+#100
+b10001000100010101000011010011110100010001000101 M
+0.
+#105
+1%
+1#
+b1 -
+b1 I
+1,
+b0 K
+b0 +
+b0 J
+b100 L
+1.
+#110
+1#
+1%
+b1 -
+b1 I
+1,
+b100011 0
+b100011 3
+b10001010101100001011111010000100100010101010001 M
+0.
+#115
+b1 K
+1$
+b1 +
+b1 J
+1)
+1(
+0#
+0%
+b0 -
+b0 I
+0,
+b0 L
+1.
+#120
+b100011001000101010101000100001101001000 M
+0.
+#125
+b10 K
+0$
+b11 +
+b11 J
+0)
+0(
+b1 L
+1.
+#130
+b10001000100010101000011010011110100010001000101 M
+0.
+#135
+1,
+b101 K
+b10 +
+b10 J
+b10 L
+1.
+#140
+b1000101010110000101111101001100010101110101001101010111 M
+0.
+#145
+1*
+1(
+b111 K
+b0 +
+b0 J
+0,
+b101 L
+1.
+#150
+b100110101000101010011010101111101010010010001010100000101000100 M
+0.
+#155
+1'
+1!
+b0 K
+0(
+0*
+b111 L
+1.
+#160
+1'
+1!
+b101011 0
+b101011 3
+b101011101000010010111110100110001010111 M
+0.
+#165
+b1 K
+1$
+b1 +
+b1 J
+1)
+1(
+0'
+0!
+b0 L
+1.
+#170
+b100011001000101010101000100001101001000 M
+0.
+#175
+b10 K
+0$
+b11 +
+b11 J
+0)
+0(
+b1 L
+1.
+#180
+b10001000100010101000011010011110100010001000101 M
+0.
+#185
+1,
+b110 K
+b10 +
+b10 J
+b10 L
+1.
+#190
+b1000101010110000101111101001100010101110101001101010111 M
+0.
+#195
+1*
+1&
+b0 K
+b0 +
+b0 J
+0,
+b110 L
+1.
+#200
+b10011010100010101001101010111110101011101010010010010010101010001000101 M
+0.

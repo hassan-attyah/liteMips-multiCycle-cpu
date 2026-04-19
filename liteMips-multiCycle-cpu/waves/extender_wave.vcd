@@ -1,0 +1,54 @@
+$date
+	Sun Apr 19 17:44:01 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ns
+$end
+$scope module extender_tb $end
+$var wire 32 ! out [31:0] $end
+$var reg 16 " in [15:0] $end
+$scope module uut $end
+$var wire 16 # in [15:0] $end
+$var wire 32 $ out [31:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+b101 $
+b101 #
+b101 "
+b101 !
+$end
+#10
+b11111111111111111000000000000101 !
+b11111111111111111000000000000101 $
+b1000000000000101 "
+b1000000000000101 #
+#20
+b111111111111111 !
+b111111111111111 $
+b111111111111111 "
+b111111111111111 #
+#30
+b11111111111111111000000000000000 !
+b11111111111111111000000000000000 $
+b1000000000000000 "
+b1000000000000000 #
+#40
+b11111111111111111111111111111111 !
+b11111111111111111111111111111111 $
+b1111111111111111 "
+b1111111111111111 #
+#50
+b0 !
+b0 $
+b0 "
+b0 #
+#60

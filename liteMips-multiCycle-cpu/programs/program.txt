@@ -1,0 +1,9 @@
+lw   $8,  256($0)    # reg8  = 5
+lw   $9,  260($0)    # reg9  = 3
+add  $10, $8,  $9    # reg10 = 8
+or   $11, $8,  $9    # reg11 = 7
+sw   $10, 264($0)    # mem[264] = 8
+lw   $12, 264($0)    # reg12 = 8
+beq  $10, $12, done  # branch taken → skip next
+or   $8,  $0,  $0    # SKIPPED → reg8 stays 5
+done: or $13, $8, $9 # reg13 = 7

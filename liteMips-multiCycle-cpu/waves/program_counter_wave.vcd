@@ -1,0 +1,113 @@
+$date
+	Sun Apr 19 14:37:42 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ns
+$end
+$scope module program_counter_tb $end
+$var wire 32 ! pc_out [31:0] $end
+$var reg 1 " clk $end
+$var reg 1 # pc_enable $end
+$var reg 32 $ pc_next [31:0] $end
+$var reg 1 % reset $end
+$scope module uut $end
+$var wire 1 " clk $end
+$var wire 1 # pc_enable $end
+$var wire 32 & pc_next [31:0] $end
+$var wire 1 % reset $end
+$var reg 32 ' pc_out [31:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+bx '
+b0 &
+1%
+b0 $
+0#
+0"
+bx !
+$end
+#5
+b0 !
+b0 '
+1"
+#10
+0"
+b100 $
+b100 &
+1#
+0%
+#15
+b100 !
+b100 '
+1"
+#20
+0"
+b1000 $
+b1000 &
+#25
+b1000 !
+b1000 '
+1"
+#30
+0"
+b1100 $
+b1100 &
+#35
+b1100 !
+b1100 '
+1"
+#40
+0"
+b11011110101011011011111011101111 $
+b11011110101011011011111011101111 &
+0#
+#45
+1"
+#50
+0"
+#55
+1"
+#60
+0"
+b10000 $
+b10000 &
+1#
+#65
+b10000 !
+b10000 '
+1"
+#70
+0"
+b1000000 $
+b1000000 &
+#75
+b1000000 !
+b1000000 '
+1"
+#80
+0"
+1%
+#85
+b0 !
+b0 '
+1"
+#90
+0"
+b100 $
+b100 &
+0%
+#95
+b100 !
+b100 '
+1"
+#100
+0"
